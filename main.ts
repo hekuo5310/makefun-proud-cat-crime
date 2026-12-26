@@ -1,6 +1,6 @@
 // Exhibit A, Unbothered — entry for u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.
 // The orange suspect poses, eyes shut with pride, paw resting
-// on the plant pot it plainly toppled.
+// on the plant pot it so plainly toppled.
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
