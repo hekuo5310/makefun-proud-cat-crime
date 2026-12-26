@@ -2,7 +2,7 @@
 
 [![make.fun · u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.svg)](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
 
-My entry for the make.fun bounty **Exhibit A, Unbothered** (u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8), deadline 2026-12-26 16:15 Asia/Shanghai, $2.01 pool, 10 places paid.
+This repository holds my entry for the make.fun bounty **Exhibit A, Unbothered** (u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8), deadline 2026-12-26 16:15 Asia/Shanghai, $2.01 pool, 10 places paid.
 
 > Orange cat, eyes closed in pride, paw on the toppled plant pot.
 
